@@ -1,0 +1,9 @@
+# Our chosen PSF models:
+# PSF_NIRCam_in_flight_opd_filter_F090W.fits
+# PSF_NIRCam_in_flight_opd_filter_F200W.fits
+# PSF_NIRCam_in_flight_opd_filter_F210M.fits
+# PSF_NIRCam_in_flight_opd_filter_F360M.fits
+# Search "PSF simulation library" here:
+
+https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-performance/nircam-point-spread-functions#gsc.tab=0
+
