@@ -1082,7 +1082,7 @@ PATH_MODEL = 'Simulation_CloudModels/'
 warnings.filterwarnings('ignore')
 extensive_save = False   # if True, saves sim.images alongside parameters
 os.makedirs(PATH_SAVE, exist_ok=True)
-os.makedirs(PATH_SAVE + '_Fitting', exist_ok=True)
+os.makedirs(PATH_SAVE.replace('/', '_Fitting/'), exist_ok=True)
 
 
 # ----------------------------
