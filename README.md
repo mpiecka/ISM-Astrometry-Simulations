@@ -7,10 +7,10 @@ The differential space, in which the astrometric fitting is performed, is non-in
 The simulation cloud models are represent by images of Earth's atmospheric clouds. Our aim is not to reproduce exact morphological properties of ISM cloud, instead we rely on a phenomenological approach in which we assume that the atmospherical clouds are morphologically similar enough to ISM clouds, although the underlying physical processes that formed these clouds are different. The images were taken by the authors of the code using personal cameras. The primary results of our simulations are based on the main six clouds, labelled according to the type of atmospheric cloud (those indexed as `1` are morphologically more simple when compared to `2`), with the 35 extra cloud being used only for investigating the impact of Haralick textural features on the astrometric results.
 
 The following precomputed JWST/NIRCam PSF models are used in our simulations:
-'- PSF_NIRCam_in_flight_opd_filter_F090W.fits
-'- PSF_NIRCam_in_flight_opd_filter_F200W.fits
-'- PSF_NIRCam_in_flight_opd_filter_F210M.fits
--' PSF_NIRCam_in_flight_opd_filter_F360M.fits
+- `PSF_NIRCam_in_flight_opd_filter_F090W.fits`
+- `PSF_NIRCam_in_flight_opd_filter_F200W.fits`
+- `PSF_NIRCam_in_flight_opd_filter_F210M.fits`
+- `PSF_NIRCam_in_flight_opd_filter_F360M.fits`
 These PSF models are obtained from the JWST NIRCam PSF Simulation Library, provided by the Space Telescope Science Institute (STScI). They were generated using STPSF (formerly WebbPSF), based on representative JWST optical path difference (OPD) maps. The authors do not host the used JWST PSF images - instead, a link to access them is provided in `Simulation_PSFsConvolution/link_to_PSFs.txt`. Once downloaded, the PSF models should be placed in the corresponding folder.
 
 The code is written for Python 3.13.1. Required packages and their versions are listed in `requirements.txt`.
