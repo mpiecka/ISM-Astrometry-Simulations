@@ -20,5 +20,7 @@ The code is written for Python 3.13.1. Required packages and their versions are 
 # References:
 
 [1] https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-performance/nircam-point-spread-functions
+
 [2] Perrin, M. D., et al. 2014, Updated point spread function simulations for JWST with WebbPSF, 2014SPIE.9143E..3XP, DOI: 10.1117/12.2056689
+
 [3] Rigby, J., et al. 2023, Characterization of JWST science performance from commissioning, Publications of the Astronomical Society of the Pacific, 135, 048001
