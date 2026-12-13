@@ -13,6 +13,12 @@ The following precomputed JWST/NIRCam PSF models are used in our simulations:
 - `PSF_NIRCam_in_flight_opd_filter_F210M.fits`
 - `PSF_NIRCam_in_flight_opd_filter_F360M.fits`
 
-These PSF models are obtained from the JWST NIRCam PSF Simulation Library, provided by the Space Telescope Science Institute (STScI). They were generated using STPSF (formerly WebbPSF), based on representative JWST optical path difference (OPD) maps. The authors do not host the used JWST PSF images - instead, a link to access them is provided in `Simulation_PSFsConvolution/link_to_PSFs.txt`. Once downloaded, the PSF models should be placed in the corresponding folder.
+These PSF models are obtained from the JWST NIRCam PSF Simulation Library, provided by the Space Telescope Science Institute (STScI) [1]. They were generated using STPSF (formerly WebbPSF), based on representative JWST optical path difference (OPD) maps [2, 3]. The authors do not host the used JWST PSF images - instead, a link to access them is provided in `Simulation_PSFsConvolution/link_to_PSFs.txt`. Once downloaded, the PSF models should be placed in the corresponding folder.
 
 The code is written for Python 3.13.1. Required packages and their versions are listed in `requirements.txt`.
+
+# References:
+
+[1] https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-performance/nircam-point-spread-functions
+[2] Perrin, M. D., et al. 2014, Updated point spread function simulations for JWST with WebbPSF, 2014SPIE.9143E..3XP, DOI: 10.1117/12.2056689
+[3] Rigby, J., et al. 2023, Characterization of JWST science performance from commissioning, Publications of the Astronomical Society of the Pacific, 135, 048001
